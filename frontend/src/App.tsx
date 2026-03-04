@@ -52,7 +52,7 @@ export default function App() {
             setState("success");
 
         } catch (err) {
-            setError(err instanceof Error ? err.message : "Something went wrong.");
+            setError(err instanceof Error ? err.message : "Something really went wrong.");
             setState("error");
         }
     }, []);
