@@ -4,7 +4,7 @@ import UrlInput from "./components/UrlInput";
 import WordCloud from "./components/WordCloud";
 import { AppState, WordData } from "./types";
 
-const API_BASE = "http://localhost:8000";
+const API_BASE = "/.netlify/functions";
 
 
 export default function App() {
