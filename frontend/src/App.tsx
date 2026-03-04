@@ -4,8 +4,8 @@ import UrlInput from "./components/UrlInput";
 import WordCloud from "./components/WordCloud";
 import { AppState, WordData } from "./types";
 
-const API_BASE = window.location.hostname === "localhost" 
-    ? "http://localhost:8000" 
+const API_BASE = window.location.hostname === "localhost"
+    ? "http://localhost:8000"
     : "/api";
 
 
